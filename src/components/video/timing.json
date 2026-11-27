@@ -1,0 +1,57 @@
+{
+  "duration": 15,
+  "fps": 30,
+  "bpm": 120,
+
+  "clockIn": 0,
+  "clockTicks": [0.35, 0.7],
+  "three": 1.05,
+  "asleepAt": 1.15,
+  "typeCps": 30,
+  "deleteAt": 1.95,
+  "retypeAt": 2.25,
+  "eyeOpenAt": 2.0,
+  "eyeOpenDur": 1.0,
+  "spinAt": 2.3,
+
+  "agent": 3.0,
+  "statusGap": 0.25,
+  "statusCps": 70,
+  "cardsAt": [3.2, 3.5, 3.8, 4.1],
+  "fansAt": 3.9,
+  "fansEnd": 5.4,
+  "fansTarget": 340,
+
+  "resist": 5.1,
+  "resistDur": 0.9,
+  "collapseAt": 5.5,
+  "flareAt": 6.0,
+  "zoomAt": 6.0,
+  "zoomDur": 0.7,
+
+  "rosterAt": 6.5,
+  "sleevesAt": 6.7,
+  "recordsAt": 7.2,
+  "headlineAt": 7.55,
+  "ticksAt": 8.0,
+  "tickStep": 0.125,
+
+  "teaseAt": 8.85,
+  "teaseHoldEnd": 9.85,
+
+  "eyeBackAt": 9.9,
+  "armAt": 10.05,
+  "dropAt": 10.55,
+  "lockAt": 10.6,
+  "lockedTextAt": 10.7,
+  "lockedCps": 40,
+
+  "endAt": 11.5,
+  "eyeUpAt": 11.6,
+  "headlineEndAt": 12.1,
+  "taglineAt": 12.9,
+  "taglineCps": 34,
+  "ctaAt": 13.3,
+  "blinkAt": 13.4,
+  "blinkDur": 1.5
+}
